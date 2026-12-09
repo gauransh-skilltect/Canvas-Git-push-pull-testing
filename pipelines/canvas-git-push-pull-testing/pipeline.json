@@ -1,0 +1,47 @@
+{
+  "id": 4138,
+  "name": "Canvas-Git-push-pull-testing",
+  "description": "Pipeline Canvas-Git-push-pull-testing version v1",
+  "provider": "gcp",
+  "region": "us-central1",
+  "version": 1,
+  "components": [
+    {
+      "id": "gcp-storage-1796797078347",
+      "data": {
+        "name": "GCP-STORAGE-0clkgq",
+        "type": "gcp-storage",
+        "config": {
+          "projectId": "concrete-craft-499613-a6",
+          "bucketName": "ggaurcloud",
+          "locationType": "Region",
+          "encryptionType": "google-managed",
+          "objectVersioning": false,
+          "retentionEnabled": false,
+          "softDeletePolicy": false,
+          "storageClassMode": "defaultStorageClass",
+          "accessControlModel": "Uniform",
+          "defaultStorageClass": "STANDARD",
+          "crossBucketReplication": false,
+          "publicAccessPrevention": false
+        },
+        "parentId": null,
+        "nestingLevel": 0,
+        "componentType": "gcp-storage",
+        "isConfigValid": true,
+        "validationError": false,
+        "hasIncompleteConfig": false,
+        "configModifiedByUser": true
+      },
+      "type": "cloudComponent",
+      "style": {},
+      "position": {
+        "x": 173,
+        "y": 234.33333206176758
+      }
+    }
+  ],
+  "connections": [],
+  "publishedAt": "2026-12-09T07:18:03.232Z",
+  "publishedBy": "gauransh.gaur"
+}
