@@ -1,0 +1,49 @@
+{
+  "id": 4141,
+  "name": "testing121212",
+  "description": "Pipeline testing121212 version v1",
+  "provider": "gcp",
+  "region": "us-central1",
+  "version": 1,
+  "components": [
+    {
+      "id": "gcp-storage-1796802004835",
+      "data": {
+        "name": "GCP-STORAGE-cao5yq",
+        "type": "gcp-storage",
+        "config": {
+          "region": "asia-south2",
+          "projectId": "concrete-craft-499613-a6",
+          "bucketName": "ggaur1111",
+          "locationType": "Region",
+          "encryptionType": "google-managed",
+          "objectVersioning": false,
+          "retentionEnabled": false,
+          "softDeletePolicy": false,
+          "storageClassMode": "defaultStorageClass",
+          "accessControlModel": "Uniform",
+          "defaultStorageClass": "STANDARD",
+          "crossBucketReplication": false,
+          "publicAccessPrevention": false
+        },
+        "parentId": null,
+        "nestingLevel": 0,
+        "componentType": "gcp-storage",
+        "isConfigValid": true,
+        "validationError": false,
+        "deploymentStatus": "success",
+        "hasIncompleteConfig": false,
+        "configModifiedByUser": true
+      },
+      "type": "cloudComponent",
+      "style": {},
+      "position": {
+        "x": 325,
+        "y": 215.33333206176758
+      }
+    }
+  ],
+  "connections": [],
+  "publishedAt": "2026-12-09T07:44:57.873Z",
+  "publishedBy": "gauransh.gaur"
+}
