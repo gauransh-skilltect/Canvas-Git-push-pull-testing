@@ -12,9 +12,9 @@
         "name": "GCP-STORAGE-cao5yq",
         "type": "gcp-storage",
         "config": {
-          "region": "asia-south2",
+          "region": "asia-south1",
           "projectId": "concrete-craft-499613-a6",
-          "bucketName": "ggaur1111",
+          "bucketName": "ggaur11112",
           "locationType": "Region",
           "encryptionType": "google-managed",
           "objectVersioning": false,
@@ -27,6 +27,8 @@
           "publicAccessPrevention": false
         },
         "parentId": null,
+        "isTainted": false,
+        "scalingMode": "none",
         "nestingLevel": 0,
         "componentType": "gcp-storage",
         "isConfigValid": true,
@@ -44,6 +46,6 @@
     }
   ],
   "connections": [],
-  "publishedAt": "2026-12-09T07:49:20.035Z",
-  "publishedBy": "aditya.bhardwaj"
+  "publishedAt": "2026-12-09T08:23:19.666Z",
+  "publishedBy": "gauransh.gaur"
 }
