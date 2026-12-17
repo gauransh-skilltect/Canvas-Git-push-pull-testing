@@ -1,0 +1,141 @@
+{
+  "id": 4211,
+  "name": "SECUTIY-Y",
+  "description": "",
+  "provider": "aws",
+  "region": "us-east-1",
+  "version": 1,
+  "components": [
+    {
+      "id": "aws-region-1797419514899",
+      "data": {
+        "name": "region-xg6cif",
+        "type": "aws-region",
+        "scope": "region",
+        "config": {
+          "region": "us-east-1"
+        },
+        "parentId": null,
+        "nestingLevel": 0,
+        "isConfigValid": true,
+        "validationError": false,
+        "deploymentStatus": "success"
+      },
+      "type": "container",
+      "style": {
+        "width": 1200,
+        "height": 900
+      },
+      "position": {
+        "x": 167,
+        "y": 160.33333206176758
+      }
+    },
+    {
+      "id": "aws-vpc-1797419519728",
+      "data": {
+        "name": "vpc-gowayh",
+        "type": "aws-vpc",
+        "scope": "region",
+        "config": {
+          "vpcId": "vpc-053f2d2b7e1e5f9ca",
+          "vpcMode": "Existing",
+          "awsRegion": "us-east-1",
+          "createInternetGateway": true
+        },
+        "parentId": "aws-region-1797419514899",
+        "nestingLevel": 1,
+        "isConfigValid": true,
+        "validationError": false,
+        "deploymentStatus": "success",
+        "hasIncompleteConfig": false,
+        "configModifiedByUser": true
+      },
+      "type": "container",
+      "style": {
+        "width": 1000,
+        "height": 800
+      },
+      "position": {
+        "x": 245,
+        "y": 257.99999618530273
+      }
+    },
+    {
+      "id": "aws-security-group-1797419547330",
+      "data": {
+        "name": "AWS-SECURITY-GROUP-a53ui7",
+        "type": "aws-security-group",
+        "scope": "vpc",
+        "config": {
+          "name": "anshika-security-grp345",
+          "vpcId": "vpc-053f2d2b7e1e5f9ca",
+          "region": "us-east-1",
+          "description": "Managed by InfraGlide",
+          "egressRules": [],
+          "ingressRules": []
+        },
+        "parentId": "aws-vpc-1797419519728",
+        "nestingLevel": 2,
+        "componentType": "aws-security-group",
+        "isConfigValid": true,
+        "validationError": false,
+        "deploymentStatus": "success",
+        "hasIncompleteConfig": false,
+        "configModifiedByUser": true,
+        "_preContainerInheritedValues": {
+          "vpcId": {
+            "present": false
+          },
+          "region": {
+            "present": false
+          }
+        }
+      },
+      "type": "cloudComponent",
+      "style": {},
+      "position": {
+        "x": 534,
+        "y": 461.8333282470703
+      }
+    },
+    {
+      "id": "aws-security-group-1797419877955",
+      "data": {
+        "name": "AWS-SECURITY-GROUP-cx3lhc",
+        "type": "aws-security-group",
+        "scope": "vpc",
+        "config": {
+          "name": "anshika-security-grp12",
+          "vpcId": "vpc-053f2d2b7e1e5f9ca",
+          "region": "us-east-1",
+          "description": "Managed by InfraGlide",
+          "egressRules": [],
+          "ingressRules": []
+        },
+        "parentId": "aws-vpc-1797419519728",
+        "nestingLevel": 2,
+        "componentType": "aws-security-group",
+        "isConfigValid": false,
+        "validationError": false,
+        "hasIncompleteConfig": true,
+        "configModifiedByUser": true,
+        "_preContainerInheritedValues": {
+          "vpcId": {
+            "present": false
+          },
+          "region": {
+            "present": false
+          }
+        }
+      },
+      "type": "cloudComponent",
+      "style": {},
+      "position": {
+        "x": 551,
+        "y": 601.9999961853027
+      }
+    }
+  ],
+  "connections": []
+}
