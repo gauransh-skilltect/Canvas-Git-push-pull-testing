@@ -1,0 +1,128 @@
+{
+  "id": 4190,
+  "name": "cdn-lb-414148",
+  "description": "A Cloud Storage bucket serving as a backend bucket for a Global HTTP(S) Load Balancer with Cloud CDN enabled.",
+  "provider": "gcp",
+  "region": "us-central1",
+  "version": 1,
+  "components": [
+    {
+      "id": "gcp-lb-backend-bucket-1",
+      "data": {
+        "name": "Backend Bucket",
+        "type": "gcp-lb-backend-bucket",
+        "config": {
+          "name": "gg-backend-bucket",
+          "region": "us-central1",
+          "projectId": "concrete-craft-499613-a6",
+          "enable_cdn": false,
+          "cloudStorageBucket": "ggaur"
+        },
+        "parentId": null,
+        "isTainted": false,
+        "scalingMode": "none",
+        "nestingLevel": 0,
+        "componentType": "gcp-lb-backend-bucket",
+        "isConfigValid": true,
+        "validationError": false,
+        "deploymentStatus": "success",
+        "hasIncompleteConfig": false,
+        "configModifiedByUser": true
+      },
+      "type": "cloudComponent",
+      "style": {},
+      "position": {
+        "x": 100,
+        "y": 270
+      }
+    },
+    {
+      "id": "gcp-cdn-1",
+      "data": {
+        "name": "Cloud CDN",
+        "type": "gcp-cdn",
+        "config": {
+          "name": "cdn-lb-cdn",
+          "region": "us-central1",
+          "cdnName": "gg-cdn-lb-cdn",
+          "cacheMode": "USE_ORIGIN_HEADERS",
+          "enableCdn": true,
+          "maxTtlSec": 86500,
+          "projectId": "concrete-craft-499613-a6",
+          "originType": "custom origin",
+          "clientTtlSec": 300,
+          "customOrigin": "{\"domain\":\"example.com\",\"port\":443}",
+          "defaultTtlSec": 3600,
+          "negativeCaching": true,
+          "loadBalancingScheme": "EXTERNAL_MANAGED",
+          "_connectedBackendBucket": "gg-backend-bucket"
+        },
+        "parentId": null,
+        "isTainted": false,
+        "scalingMode": "none",
+        "nestingLevel": 0,
+        "componentType": "gcp-cdn",
+        "isConfigValid": true,
+        "validationError": false,
+        "deploymentStatus": "success",
+        "hasIncompleteConfig": false,
+        "configModifiedByUser": true
+      },
+      "type": "cloudComponent",
+      "style": {},
+      "position": {
+        "x": -60,
+        "y": 405
+      }
+    },
+    {
+      "id": "gcp-lb-frontend-1",
+      "data": {
+        "name": "Load Balancer Frontend",
+        "type": "gcp-lb-frontend",
+        "config": {
+          "name": "gg-load-balancer-frontend",
+          "port": 80,
+          "category": "APPLICATION",
+          "isGlobal": true,
+          "enableSsl": false,
+          "projectId": "concrete-craft-499613-a6",
+          "ipProtocol": "TCP",
+          "defaultService": "gg-backend-bucket",
+          "managedDomains": [],
+          "loadBalancingScheme": "EXTERNAL_MANAGED_GLOBAL"
+        },
+        "parentId": null,
+        "isTainted": false,
+        "scalingMode": "none",
+        "nestingLevel": 0,
+        "componentType": "gcp-lb-frontend",
+        "isConfigValid": true,
+        "validationError": false,
+        "deploymentStatus": "success",
+        "hasIncompleteConfig": false,
+        "configModifiedByUser": true
+      },
+      "type": "cloudComponent",
+      "style": {},
+      "position": {
+        "x": 283,
+        "y": 342
+      }
+    }
+  ],
+  "connections": [
+    {
+      "id": "e-bb-cdn",
+      "type": "deletable",
+      "source": "gcp-lb-backend-bucket-1",
+      "target": "gcp-cdn-1"
+    },
+    {
+      "id": "e-bb-frontend",
+      "type": "deletable",
+      "source": "gcp-lb-backend-bucket-1",
+      "target": "gcp-lb-frontend-1"
+    }
+  ]
+}
