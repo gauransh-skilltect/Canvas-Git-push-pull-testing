@@ -1,0 +1,43 @@
+{
+  "id": 4179,
+  "name": "howsit-automation",
+  "description": "",
+  "provider": "azure",
+  "region": "eastus",
+  "version": 1,
+  "components": [
+    {
+      "id": "azure-keyvault-1797273825807",
+      "data": {
+        "name": "AZURE-KEYVAULT-nv5jqf",
+        "type": "azure-keyvault",
+        "config": {
+          "name": "howsit48",
+          "location": "centralindia",
+          "sku Name": "standard",
+          "tenantId": "00000000000000000",
+          "resourceGroupName": "NetworkWatcherRG",
+          "networkAcls.bypass": "AzureServices",
+          "purgeProtectionEnabled": false,
+          "softDeleteRetentionDays": 90,
+          "networkAcls.defaultAction": "Allow",
+          "publicNetworkAccessEnabled": true
+        },
+        "parentId": null,
+        "nestingLevel": 0,
+        "componentType": "azure-keyvault",
+        "isConfigValid": true,
+        "validationError": false,
+        "hasIncompleteConfig": false,
+        "configModifiedByUser": true
+      },
+      "type": "cloudComponent",
+      "style": {},
+      "position": {
+        "x": 346,
+        "y": 192.75
+      }
+    }
+  ],
+  "connections": []
+}
