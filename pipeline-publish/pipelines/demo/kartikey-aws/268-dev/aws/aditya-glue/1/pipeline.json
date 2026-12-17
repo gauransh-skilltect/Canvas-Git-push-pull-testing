@@ -1,0 +1,64 @@
+{
+  "id": 4077,
+  "name": "aditya-glue",
+  "description": "",
+  "provider": "aws",
+  "region": "us-east-1",
+  "version": 1,
+  "components": [
+    {
+      "id": "aws-region-1795852559720",
+      "data": {
+        "name": "region-bdw0yw",
+        "type": "aws-region",
+        "label": "ap-south-1",
+        "config": {
+          "region": "ap-south-1"
+        },
+        "parentId": null,
+        "isTainted": false,
+        "scalingMode": "none",
+        "nestingLevel": 0,
+        "isConfigValid": true,
+        "validationError": false,
+        "deploymentStatus": "destroyed"
+      },
+      "type": "container",
+      "style": {
+        "width": 1200,
+        "height": 900
+      },
+      "position": {
+        "x": 209,
+        "y": 132.33333206176758
+      }
+    },
+    {
+      "id": "aws-internet-gateway-1796718926186",
+      "data": {
+        "name": "AWS-INTERNET-GATEWAY-bmsbp5",
+        "type": "aws-internet-gateway",
+        "scope": "region",
+        "config": {
+          "name": "aditya",
+          "region": "ap-south-1",
+          "vpc_id": "vpc-0b26e8a78e7b33645"
+        },
+        "parentId": "aws-region-1795852559720",
+        "nestingLevel": 1,
+        "componentType": "aws-internet-gateway",
+        "isConfigValid": true,
+        "validationError": false,
+        "hasIncompleteConfig": false,
+        "configModifiedByUser": true
+      },
+      "type": "cloudComponent",
+      "style": {},
+      "position": {
+        "x": 804,
+        "y": 323.99999618530273
+      }
+    }
+  ],
+  "connections": []
+}
