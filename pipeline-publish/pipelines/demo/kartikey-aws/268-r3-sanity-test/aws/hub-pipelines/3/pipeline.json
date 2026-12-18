@@ -1,0 +1,101 @@
+{
+  "id": 4235,
+  "name": "hub-pipelines",
+  "description": "",
+  "provider": "aws",
+  "region": "us-east-1",
+  "version": 3,
+  "components": [
+    {
+      "id": "aws-region-1797572869007",
+      "data": {
+        "name": "region-5bdw2c",
+        "type": "aws-region",
+        "scope": "region",
+        "config": {
+          "region": "us-east-1"
+        },
+        "parentId": null,
+        "isTainted": false,
+        "scalingMode": "none",
+        "nestingLevel": 0,
+        "isConfigValid": true
+      },
+      "type": "container",
+      "style": {
+        "width": 1200,
+        "height": 900
+      },
+      "position": {
+        "x": 151,
+        "y": 105
+      }
+    },
+    {
+      "id": "aws-ec2-1797572877527",
+      "data": {
+        "name": "AWS-EC2-10mjtx",
+        "type": "aws-ec2",
+        "scope": "az",
+        "config": {
+          "awsRegion": "us-east-1",
+          "instanceType": "t3.small",
+          "rootVolumeSizeGb": 20,
+          "associatePublicIpAddress": false
+        },
+        "parentId": "aws-region-1797572869007",
+        "isTainted": false,
+        "scalingMode": "none",
+        "nestingLevel": 1,
+        "componentType": "aws-ec2",
+        "isConfigValid": false,
+        "validationError": false,
+        "_preContainerInheritedValues": {
+          "awsRegion": {
+            "present": false
+          }
+        }
+      },
+      "type": "cloudComponent",
+      "style": {},
+      "position": {
+        "x": 323.75693311582376,
+        "y": 309.2251223491028
+      }
+    },
+    {
+      "id": "aws-s3-1797572884805",
+      "data": {
+        "name": "AWS-S3-n95gge",
+        "type": "aws-s3",
+        "scope": "region",
+        "config": {
+          "awsRegion": "us-east-1",
+          "versioning": false,
+          "blockPublicAcls": true,
+          "ignorePublicAcls": true,
+          "blockPublicPolicy": true,
+          "restrictPublicBuckets": true,
+          "serverSideEncryptionAlgorithm": "AES256"
+        },
+        "parentId": "aws-region-1797572869007",
+        "nestingLevel": 1,
+        "componentType": "aws-s3",
+        "isConfigValid": false,
+        "validationError": false,
+        "_preContainerInheritedValues": {
+          "awsRegion": {
+            "present": false
+          }
+        }
+      },
+      "type": "cloudComponent",
+      "style": {},
+      "position": {
+        "x": 249.76019575856435,
+        "y": 545.3099510603589
+      }
+    }
+  ],
+  "connections": []
+}
