@@ -1,0 +1,61 @@
+{
+  "id": 4028,
+  "name": "santest",
+  "description": "",
+  "provider": "azure",
+  "region": "eastus",
+  "version": 1,
+  "components": [
+    {
+      "id": "container-region-1795768351670",
+      "data": {
+        "name": "region-ybo6g9",
+        "type": "container-region",
+        "config": {
+          "region": "eastus"
+        },
+        "parentId": null,
+        "nestingLevel": 0,
+        "isConfigValid": true,
+        "validationError": false,
+        "deploymentStatus": "success"
+      },
+      "type": "container",
+      "style": {
+        "width": 1000,
+        "height": 800
+      },
+      "position": {
+        "x": 463,
+        "y": 157
+      }
+    },
+    {
+      "id": "azure-iam-1795768355976",
+      "data": {
+        "name": "AZURE-IAM-4ni8o4",
+        "type": "azure-iam",
+        "config": {
+          "name": "sdgff",
+          "location": "eastus",
+          "resourceGroupName": "NetworkWatcherRG"
+        },
+        "parentId": "container-region-1795768351670",
+        "nestingLevel": 1,
+        "componentType": "azure-iam",
+        "isConfigValid": true,
+        "validationError": false,
+        "deploymentStatus": "success",
+        "hasIncompleteConfig": false,
+        "configModifiedByUser": true
+      },
+      "type": "cloudComponent",
+      "style": {},
+      "position": {
+        "x": 768.0687022900764,
+        "y": 667.6564885496183
+      }
+    }
+  ],
+  "connections": []
+}
