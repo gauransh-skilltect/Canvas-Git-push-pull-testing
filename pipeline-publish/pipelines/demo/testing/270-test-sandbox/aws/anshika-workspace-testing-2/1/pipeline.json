@@ -1,0 +1,75 @@
+{
+  "id": 3958,
+  "name": "anshika-workspace-testing-2",
+  "description": "",
+  "provider": "aws",
+  "region": "us-east-1",
+  "version": 1,
+  "components": [
+    {
+      "id": "aws-region-1794386607245",
+      "data": {
+        "name": "region-a9jx7c",
+        "type": "aws-region",
+        "config": {
+          "region": "us-east-1"
+        },
+        "parentId": null,
+        "isTainted": false,
+        "scalingMode": "none",
+        "nestingLevel": 0,
+        "isConfigValid": true,
+        "validationError": false,
+        "deploymentStatus": "destroyed"
+      },
+      "type": "container",
+      "style": {
+        "width": 1200,
+        "height": 900
+      },
+      "position": {
+        "x": 245,
+        "y": 142.33333206176758
+      }
+    },
+    {
+      "id": "aws-s3-1794386611092",
+      "data": {
+        "name": "AWS-S3-ep7tkf",
+        "type": "aws-s3",
+        "config": {
+          "awsRegion": "us-east-1",
+          "bucketName": "hello-anshika",
+          "versioning": false,
+          "accesConfig": true,
+          "forceDestroy": false,
+          "encryptionType": "SSE-S3",
+          "blockPublicAcls": true,
+          "ignorePublicAcls": true,
+          "blockPublicPolicy": true,
+          "objectLockEnabled": false,
+          "versioningEnabled": false,
+          "restrictPublicBuckets": true,
+          "serverSideEncryptionAlgorithm": "AES256"
+        },
+        "parentId": "aws-region-1794386607245",
+        "isTainted": false,
+        "scalingMode": "none",
+        "nestingLevel": 1,
+        "componentType": "aws-s3",
+        "isConfigValid": true,
+        "validationError": false,
+        "deploymentStatus": "destroyed",
+        "hasIncompleteConfig": false,
+        "configModifiedByUser": true
+      },
+      "type": "cloudComponent",
+      "style": {},
+      "position": {
+        "x": 497,
+        "y": 457.99999618530273
+      }
+    }
+  ],
+  "connections": []
+}
