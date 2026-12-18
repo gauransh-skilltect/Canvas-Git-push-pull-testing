@@ -1,0 +1,129 @@
+{
+  "id": 4236,
+  "name": "Aditya-drift-sanity-test",
+  "description": "Pipeline Aditya-drift-sanity-test version v1",
+  "provider": "aws",
+  "region": "us-east-1",
+  "version": 1,
+  "components": [
+    {
+      "id": "aws-region-1797575399821",
+      "data": {
+        "name": "region-haxw4c",
+        "type": "aws-region",
+        "label": "ap-south-1",
+        "config": {
+          "region": "ap-south-1"
+        },
+        "parentId": null,
+        "isTainted": false,
+        "scalingMode": "none",
+        "nestingLevel": 0,
+        "isConfigValid": true,
+        "validationError": false,
+        "deploymentStatus": "success"
+      },
+      "type": "container",
+      "style": {
+        "width": 1200,
+        "height": 900
+      },
+      "position": {
+        "x": 153,
+        "y": 108.33333206176758
+      }
+    },
+    {
+      "id": "aws-dynamodb-1797578294682",
+      "data": {
+        "name": "AWS-DYNAMODB-5hzi6o",
+        "type": "aws-dynamodb",
+        "config": {
+          "name": "aditya",
+          "region": "ap-south-1",
+          "hashKey": "PK",
+          "tableClass": "STANDARD",
+          "ttlEnabled": true,
+          "billingMode": "PAY_PER_REQUEST",
+          "hashKeyType": "S",
+          "streamEnabled": false,
+          "ttlAttributeName": "ascsd",
+          "deletionProtectionEnabled": false,
+          "pointInTimeRecoveryEnabled": false,
+          "serverSideEncryptionEnabled": false
+        },
+        "parentId": "aws-region-1797575399821",
+        "isTainted": false,
+        "scalingMode": "none",
+        "nestingLevel": 1,
+        "componentType": "aws-dynamodb",
+        "isConfigValid": true,
+        "validationError": false,
+        "deploymentStatus": "success",
+        "hasIncompleteConfig": false,
+        "configModifiedByUser": true,
+        "_preContainerInheritedValues": {
+          "region": {
+            "present": false
+          }
+        }
+      },
+      "type": "cloudComponent",
+      "style": {},
+      "position": {
+        "x": 378.7088846880906,
+        "y": 357.77567372745733
+      }
+    },
+    {
+      "id": "aws-elasticache-1797578296553",
+      "data": {
+        "name": "AWS-ELASTICACHE-zok8p2",
+        "type": "aws-elasticache",
+        "config": {
+          "vpcId": "vpc-09b160aa32d9f6499",
+          "engine": "redis",
+          "region": "ap-south-1",
+          "nodeType": "cache.t3.micro",
+          "clusterId": "aditya",
+          "engineVersion": "7.1",
+          "numCacheNodes": 1,
+          "applyImmediately": false,
+          "securityGroupIds": [
+            "sg-0cc051b17451d2b4a",
+            "sg-048a707319df39e8e",
+            "sg-01d53a9885af67fc8",
+            "sg-05725a028a3670581"
+          ],
+          "snapshotRetentionLimit": 1,
+          "existingSubnetGroupName": "aditya-subnet-grp",
+          "parameterGroupSelectionMode": "use_default"
+        },
+        "parentId": "aws-region-1797575399821",
+        "isTainted": false,
+        "scalingMode": "none",
+        "nestingLevel": 1,
+        "componentType": "aws-elasticache",
+        "isConfigValid": true,
+        "validationError": false,
+        "deploymentStatus": "success",
+        "hasIncompleteConfig": false,
+        "configModifiedByUser": true,
+        "_preContainerInheritedValues": {
+          "region": {
+            "present": false
+          }
+        }
+      },
+      "type": "cloudComponent",
+      "style": {},
+      "position": {
+        "x": 781,
+        "y": 333.99999618530273
+      }
+    }
+  ],
+  "connections": [],
+  "publishedAt": "2026-12-18T10:51:17.791Z",
+  "publishedBy": "aditya.bhardwaj"
+}
