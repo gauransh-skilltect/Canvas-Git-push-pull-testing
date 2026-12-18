@@ -1,0 +1,10 @@
+{
+  "id": 3926,
+  "name": "oidc-test-47-prod.",
+  "description": "",
+  "provider": "gcp",
+  "region": "us-central1",
+  "version": 1,
+  "components": [],
+  "connections": []
+}
