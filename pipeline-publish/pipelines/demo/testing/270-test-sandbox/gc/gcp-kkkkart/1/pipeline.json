@@ -1,0 +1,45 @@
+{
+  "id": 4244,
+  "name": "gcp-kkkkart",
+  "description": "",
+  "provider": "gcp",
+  "region": "us-central1",
+  "version": 1,
+  "components": [
+    {
+      "id": "gcp-storage-1797580937118",
+      "data": {
+        "name": "GCP-STORAGE-relibw",
+        "type": "gcp-storage",
+        "config": {
+          "projectId": "concrete-craft-499613-a6",
+          "bucketName": "kartikey-sanity-r3",
+          "locationType": "Region",
+          "encryptionType": "google-managed",
+          "objectVersioning": false,
+          "retentionEnabled": false,
+          "softDeletePolicy": false,
+          "storageClassMode": "defaultStorageClass",
+          "accessControlModel": "Uniform",
+          "defaultStorageClass": "STANDARD",
+          "crossBucketReplication": false,
+          "publicAccessPrevention": false
+        },
+        "parentId": null,
+        "nestingLevel": 0,
+        "componentType": "gcp-storage",
+        "isConfigValid": true,
+        "validationError": false,
+        "hasIncompleteConfig": false,
+        "configModifiedByUser": true
+      },
+      "type": "cloudComponent",
+      "style": {},
+      "position": {
+        "x": 157,
+        "y": 281
+      }
+    }
+  ],
+  "connections": []
+}
