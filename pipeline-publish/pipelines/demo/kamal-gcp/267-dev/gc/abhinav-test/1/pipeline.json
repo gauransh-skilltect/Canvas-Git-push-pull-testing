@@ -1,0 +1,73 @@
+{
+  "id": 4281,
+  "name": "abhinav-test",
+  "description": "",
+  "provider": "gcp",
+  "region": "us-central1",
+  "version": 1,
+  "components": [
+    {
+      "id": "container-region-1798535782221",
+      "data": {
+        "name": "region-rrxoig",
+        "type": "container-region",
+        "label": "asia-east1",
+        "config": {
+          "region": "asia-east1",
+          "projectId": "concrete-craft-499613-a6",
+          "regionName": "asia-east1"
+        },
+        "parentId": null,
+        "nestingLevel": 0,
+        "isConfigValid": true,
+        "validationError": false,
+        "deploymentStatus": "running"
+      },
+      "type": "container",
+      "style": {
+        "width": 1000,
+        "height": 800
+      },
+      "position": {
+        "x": 89.99998474121094,
+        "y": 250.4461784362793
+      }
+    },
+    {
+      "id": "gcp-storage-1798535783708",
+      "data": {
+        "name": "GCP-STORAGE-x822zu",
+        "type": "gcp-storage",
+        "config": {
+          "projectId": "concrete-craft-499613-a6",
+          "bucketName": "abhinav-unique",
+          "locationType": "Region",
+          "encryptionType": "google-managed",
+          "objectVersioning": false,
+          "retentionEnabled": false,
+          "softDeletePolicy": false,
+          "storageClassMode": "defaultStorageClass",
+          "accessControlModel": "Uniform",
+          "defaultStorageClass": "STANDARD",
+          "crossBucketReplication": false,
+          "publicAccessPrevention": false
+        },
+        "parentId": "container-region-1798535782221",
+        "nestingLevel": 1,
+        "componentType": "gcp-storage",
+        "isConfigValid": true,
+        "validationError": false,
+        "deploymentStatus": "running",
+        "hasIncompleteConfig": false,
+        "configModifiedByUser": true
+      },
+      "type": "cloudComponent",
+      "style": {},
+      "position": {
+        "x": 175.44229346400277,
+        "y": 600.6538090337431
+      }
+    }
+  ],
+  "connections": []
+}
