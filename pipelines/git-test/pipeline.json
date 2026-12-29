@@ -1,0 +1,89 @@
+{
+  "id": 4276,
+  "name": "git-test",
+  "description": "Pipeline git-test version v2",
+  "provider": "gcp",
+  "region": "us-central1",
+  "version": 2,
+  "components": [
+    {
+      "id": "container-region-1796277945506",
+      "data": {
+        "name": "region-0avyl4",
+        "type": "container-region",
+        "label": "asia-south2",
+        "config": {
+          "region": "asia-south2",
+          "projectId": "concrete-craft-499613-a6",
+          "regionName": "asia-south2"
+        },
+        "parentId": null,
+        "nestingLevel": 0,
+        "isConfigValid": true
+      },
+      "type": "container",
+      "style": {
+        "width": 1000,
+        "height": 800
+      },
+      "position": {
+        "x": 249,
+        "y": 116.33333206176758
+      }
+    },
+    {
+      "id": "gcp-dataproc-1796277958338",
+      "data": {
+        "name": "GCP-DATAPROC-egy7h8",
+        "type": "gcp-dataproc",
+        "config": {
+          "mode": "STANDARD",
+          "zone": "asia-south2-a",
+          "region": "asia-south2",
+          "projectId": "concrete-craft-499613-a6",
+          "encryption": "GOOGLE_MANAGED",
+          "shieldedVm": false,
+          "subnetwork": "aditya",
+          "clusterName": "aditya",
+          "workerCount": 2,
+          "enableKerberos": true,
+          "gatewayEnabled": true,
+          "internalIpOnly": false,
+          "kerberosKmsKey": "projects/concrete-craft-499613-a6/locations/asia-south1/keyRings/dataproc-krb-keyring/cryptoKeys/dataproc-krb-key/cryptoKeyVersions/1",
+          "masterDiskType": "pd-standard",
+          "workerDiskType": "pd-standard",
+          "masterLocalSsds": 0,
+          "workerLocalSsds": 0,
+          "enableAutoscaling": false,
+          "workerMachineType": "n1-standard-4",
+          "masterBootDiskSize": 100,
+          "workerBootDiskSize": 100,
+          "secondaryWorkerType": "PREEMPTIBLE",
+          "dataprocImageVersion": "2.1-debian11",
+          "secondaryWorkerCount": 0,
+          "dataprocMasterMachine": "n1-standard-4",
+          "secondaryWorkerDiskType": "pd-standard",
+          "secondaryWorkerLocalSsds": 0,
+          "secondaryWorkerMachineType": "n1-standard-4",
+          "secondaryWorkerBootDiskSize": 100
+        },
+        "parentId": "container-region-1796277945506",
+        "nestingLevel": 1,
+        "componentType": "gcp-dataproc",
+        "isConfigValid": true,
+        "validationError": false,
+        "hasIncompleteConfig": false,
+        "configModifiedByUser": true
+      },
+      "type": "cloudComponent",
+      "style": {},
+      "position": {
+        "x": 522.1568998109641,
+        "y": 354.51858495268795
+      }
+    }
+  ],
+  "connections": [],
+  "publishedAt": "2026-12-29T06:14:40.788Z",
+  "publishedBy": "kartikey.purohit"
+}
