@@ -1,0 +1,51 @@
+{
+  "id": 4290,
+  "name": "cdnqwe",
+  "description": "",
+  "provider": "azure",
+  "region": "eastus",
+  "version": 1,
+  "components": [
+    {
+      "id": "azure-cdn-1798613829758",
+      "data": {
+        "name": "AZURE-CDN-gxkjq7",
+        "type": "azure-cdn",
+        "config": {
+          "sku Name": "Standard_AzureFrontDoor",
+          "originName": "origin",
+          "endpointName": "vnb",
+          "originHttpPort": 80,
+          "healthProbePath": "/",
+          "originHttpsPort": 443,
+          "healthProbeMethod": "HEAD",
+          "forwardingProtocol": "HttpsOnly",
+          "supportedProtocols": "HttpAndHttps",
+          "healthProbeProtocol": "Https",
+          "httpsRedirectEnabled": true,
+          "routePatternsToMatch": [
+            "/*"
+          ],
+          "healthProbeIntervalSeconds": 100,
+          "certificateNameCheckEnabled": true
+        },
+        "tfSlot": 1,
+        "parentId": null,
+        "nestingLevel": 0,
+        "componentType": "azure-cdn",
+        "isConfigValid": false,
+        "tfSlotHighWater": 1,
+        "validationError": false,
+        "hasIncompleteConfig": true,
+        "configModifiedByUser": true
+      },
+      "type": "cloudComponent",
+      "style": {},
+      "position": {
+        "x": 337,
+        "y": 170.33333206176758
+      }
+    }
+  ],
+  "connections": []
+}
