@@ -1,0 +1,77 @@
+{
+  "id": 4289,
+  "name": "cdntest123",
+  "description": "",
+  "provider": "azure",
+  "region": "eastus",
+  "version": 1,
+  "components": [
+    {
+      "id": "azure-storage-1798614738149",
+      "data": {
+        "name": "AZURE-STORAGE-9w4z55",
+        "type": "azure-storage",
+        "config": {
+          "name": "anshikais",
+          "location": "centralindia",
+          "accountTier": "Standard",
+          "storageMode": "Create",
+          "resourceGroupName": "Dev_ResourceGroup",
+          "accountKindStandard": "StorageV2",
+          "accountReplicationTypeStandard": "GRS",
+          "requireEncryptionInTransitForSmb": true
+        },
+        "tfSlot": 2,
+        "parentId": null,
+        "nestingLevel": 0,
+        "componentType": "azure-storage",
+        "isConfigValid": true,
+        "tfSlotHighWater": 3,
+        "validationError": false,
+        "hasIncompleteConfig": false,
+        "configModifiedByUser": true
+      },
+      "type": "cloudComponent",
+      "style": {},
+      "position": {
+        "x": 154.25,
+        "y": 311.74999809265137
+      }
+    },
+    {
+      "id": "azure-keyvault-1798614797332",
+      "data": {
+        "name": "AZURE-KEYVAULT-l8n6ac",
+        "type": "azure-keyvault",
+        "config": {
+          "name": "anshika123",
+          "location": "centralindia",
+          "sku Name": "standard",
+          "tenantId": "1892c57a-295b-4a42-a0ad-87a86e69d0d6",
+          "resourceGroupName": "Dev_ResourceGroup",
+          "networkAcls.bypass": "AzureServices",
+          "purgeProtectionEnabled": false,
+          "softDeleteRetentionDays": 90,
+          "networkAcls.defaultAction": "Allow",
+          "publicNetworkAccessEnabled": true
+        },
+        "tfSlot": 3,
+        "parentId": null,
+        "nestingLevel": 0,
+        "componentType": "azure-keyvault",
+        "isConfigValid": true,
+        "tfSlotHighWater": 3,
+        "validationError": false,
+        "hasIncompleteConfig": false,
+        "configModifiedByUser": true
+      },
+      "type": "cloudComponent",
+      "style": {},
+      "position": {
+        "x": 212.375,
+        "y": 246.45833110809326
+      }
+    }
+  ],
+  "connections": []
+}
